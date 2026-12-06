@@ -124,4 +124,4 @@ public class AutoTotem implements ClientModInitializer {
         timer = 0;
         wait = 0;
     }
-					}
+}
